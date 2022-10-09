@@ -60,7 +60,7 @@ Sunverge Live Data JSON = {
 The script then re-formats the information from the Sunverge live data into a new JSON file and uploads it to ChargeHQ as shown in the example below.
 
 ChargeHQ JSON payload = {
-  "siteId": "f3aab5e6-3434-4d6d-92d3-10a11a3ac2bb",
+  "siteId": "charge-hq-push-api-key",
   "tsms": 1665354825000,
   "siteMeters": {
     "production_kw": 1.2,
