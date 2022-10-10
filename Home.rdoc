@@ -78,5 +78,5 @@ The script will work fine on any GNU/Linux-type OS, like for example a Raspberry
 
 Example usage:-
 
-nohup nice sunverge2chargehq --quiet > /path-to-log-file
+nohup nice sunverge2chargehq --quiet > /path-to-log-file &
 
